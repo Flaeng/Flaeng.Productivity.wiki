@@ -1,1 +1,1 @@
-Welcome to the Flaeng.Productivity wiki!
+Documentation can be found [here](https://github.com/Flaeng/Flaeng.Productivity/blob/main/docs/README.md)
